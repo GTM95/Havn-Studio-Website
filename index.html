@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Havn Studio — Web & App Development</title>
+  <meta name="description" content="Havn Studio creates beautiful websites and powerful business applications that help companies grow. From first impression to lasting results." />
+  <meta name="keywords" content="website design, web development, business applications, digital agency, company website, app development" />
+  <meta property="og:site_name" content="Havn Studio" />
+  <meta property="og:title" content="Havn Studio — Websites & Business Applications" />
+  <meta property="og:description" content="We create the online presence and digital tools your business needs to grow. Custom websites, business platforms, and customer-facing applications." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/og-image.jpg" />
+  <meta property="og:url" content="https://havnstudio.com" />
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Havn Studio — Websites & Business Applications">
+  <meta name="twitter:description" content="We create the online presence and digital tools your business needs to grow.">
+  <meta name="twitter:image" content="/assets/og-image.jpg">
+
+  <!-- JSON-LD Structured Data Schema -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Havn Studio",
+      "url": "https://havnstudio.com",
+      "logo": "https://havnstudio.com/assets/logo.png",
+      "description": "Premium web design and fullstack application development agency.",
+      "telephone": "+46312847192",
+      "email": "hello@havnstudio.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Gothenburg",
+        "addressCountry": "SE"
+      }
+    }
+  </script>
+
+  <!-- Analytics -->
+  <script defer data-domain="havnstudio.com" src="https://plausible.io/js/script.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Cursor Spotlight removed per user request -->
+  <!-- Noise Overlay removed per user request -->
+
+  <!-- Particles -->
+  <canvas class="particles-canvas" id="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- Mesh Background removed per user request -->
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav-island" id="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" aria-label="Havn Studio home">
+        <div class="logo-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M2 10 L10 2 L18 10 L10 18 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M6 10 L10 6 L14 10 L10 14 Z" fill="currentColor" opacity="0.6"/>
+          </svg>
+        </div>
+        <span>Havn Studio</span>
+      </a>
+      <div class="nav-links" id="nav-links" role="menubar">
+        <a href="#services" class="nav-link" role="menuitem">Services</a>
+        <a href="#work" class="nav-link" role="menuitem">Work</a>
+        <a href="#process" class="nav-link" role="menuitem">Process</a>
+        <a href="#about" class="nav-link" role="menuitem">About</a>
+        <a href="insights.html" class="nav-link" role="menuitem">Insights</a>
+      </div>
+      <div class="nav-actions" style="display: flex; align-items: center; gap: 0.5rem; margin-left: 0.5rem;">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <button class="nav-login" id="nav-login-btn" aria-haspopup="dialog" aria-expanded="false">Client Login</button>
+        <button class="nav-cta" id="nav-cta-btn" aria-haspopup="dialog" aria-expanded="false">
+          <span>Start a project</span>
+          <span class="cta-icon" aria-hidden="true">↗</span>
+        </button>
+      </div>
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="burger-line line-1"></span>
+        <span class="burger-line line-2"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Navigation menu" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#services" class="mobile-nav-link" data-delay="0" role="menuitem">Services</a>
+      <a href="#work" class="mobile-nav-link" data-delay="1" role="menuitem">Work</a>
+      <a href="#process" class="mobile-nav-link" data-delay="2" role="menuitem">Process</a>
+      <a href="#about" class="mobile-nav-link" data-delay="3" role="menuitem">About</a>
+      <a href="#contact" class="mobile-nav-link mobile-nav-cta" data-delay="4" role="menuitem">Start a project ↗</a>
+    </nav>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero" aria-labelledby="hero-heading">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="eyebrow reveal-item">
+          <span class="status-dot" aria-hidden="true"></span>
+          Available for new projects
+        </div>
+
+        <h1 class="hero-heading reveal-item" id="hero-heading">
+          We create the<br/>
+          <span class="heading-italic">online presence</span><br/>
+          your business<br/>
+          deserves.
+        </h1>
+
+        <p class="hero-sub reveal-item">
+          Havn Studio designs and builds custom websites and business applications
+          that attract customers, simplify your operations, and grow with your company.
+        </p>
+
+        <div class="hero-actions reveal-item">
+          <button class="btn-primary" id="hero-cta-btn" aria-haspopup="dialog" aria-expanded="false">
+            <span>Book a free consultation</span>
+            <span class="btn-icon" aria-hidden="true">↗</span>
+          </button>
+          <a href="#work" class="btn-ghost" id="hero-work-btn">See what we've built</a>
+        </div>
+
+        <div class="hero-stats reveal-item" role="list" aria-label="Studio statistics">
+          <div class="stat-item" role="listitem">
+            <span class="stat-num">47</span>
+            <span class="stat-label">Projects delivered</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item" role="listitem">
+            <span class="stat-num">8</span>
+            <span class="stat-label">Years of experience</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item" role="listitem">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Clients who return</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal-item">
+        <div class="hero-card-shell">
+          <div class="hero-card-core">
+            <div class="code-window" aria-label="Code preview">
+              <div class="code-titlebar" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+                <span class="code-title">your-company.com</span>
+              </div>
+              <pre class="code-body" aria-label="Website preview"><code><span class="c-keyword">Your website</span> is live.
+
+<span class="c-fn">Visitors today</span><span class="c-punc">:</span> <span class="c-str">1,247</span>
+<span class="c-fn">New leads</span><span class="c-punc">:</span>     <span class="c-str">38</span>
+<span class="c-fn">Conversion</span><span class="c-punc">:</span>  <span class="c-str">+31%</span>
+<span class="c-fn">Load time</span><span class="c-punc">:</span>   <span class="c-var">0.9s</span>
+<span class="c-fn">Uptime</span><span class="c-punc">:</span>      <span class="c-var">99.99%</span></code></pre>
+              <div class="code-metrics" aria-label="Site performance">
+                <div class="metric">
+                  <span class="metric-dot green" aria-hidden="true"></span>
+                  <span>Site is live</span>
+                </div>
+                <div class="metric">
+                  <span class="metric-dot blue" aria-hidden="true"></span>
+                  <span>Speed score 98/100</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-floats" aria-hidden="true">
+              <div class="float-pill float-1">
+                <span class="float-icon">◉</span>
+                Fast loading
+              </div>
+              <div class="float-pill float-2">
+                <span class="float-icon">◈</span>
+                Mobile-ready
+              </div>
+              <div class="float-pill float-3">
+                <span class="float-icon">◆</span>
+                SEO optimised
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-hint" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee-section" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-inner">
+        <span>Websites</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>Business Applications</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>Online Platforms</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>E-commerce</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>Design & Branding</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>Speed Optimisation</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>Hosting & Support</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <!-- Duplicate for seamless loop -->
+        <span>Websites</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>Business Applications</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>Online Platforms</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>E-commerce</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>Design & Branding</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>Speed Optimisation</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>Hosting & Support</span>
+        <span class="sep" aria-hidden="true">·</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="section services" id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow reveal-item">What we do</div>
+        <h2 class="section-heading reveal-item" id="services-heading">
+          Your website.<br/>
+          Your application.
+        </h2>
+      </div>
+
+      <div class="services-bento reveal-item" role="list">
+
+        <!-- Service 1: Web Design (Wide) -->
+        <article class="bento-card card-web" role="listitem" aria-labelledby="service-web-heading">
+          <div class="card-shell gradient-border card-hover-glow">
+            <div class="card-core">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="2" y="3" width="20" height="14" rx="2"/>
+                  <path d="M8 21h8M12 17v4"/>
+                </svg>
+              </div>
+              <h3 class="service-title" id="service-web-heading">Websites That Win Customers</h3>
+              <p class="service-desc">
+                Your website is your first impression. We design and build sites that look stunning on every device, load instantly, and rank high on Google — so the right people find you.
+              </p>
+              <ul class="service-tags" aria-label="What's included">
+                <li>Custom design</li>
+                <li>Mobile friendly</li>
+                <li>Content management</li>
+                <li>Google ranking</li>
+              </ul>
+              <div class="card-glow card-glow-blue" aria-hidden="true"></div>
+            </div>
+          </div>
+          <div class="service-visual web-visual" aria-hidden="true">
+            <div class="browser-mock">
+              <div class="browser-bar">
+                <div class="b-dots"><span></span><span></span><span></span></div>
+                <div class="b-url">havnstudio.com</div>
+              </div>
+              <div class="browser-content">
+                <div class="bc-hero">
+                  <div class="bc-line w-60"></div>
+                  <div class="bc-line w-40"></div>
+                  <div class="bc-btn"></div>
+                </div>
+                <div class="bc-grid">
+                  <div class="bc-card"></div>
+                  <div class="bc-card"></div>
+                  <div class="bc-card"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Service 2: Fullstack (Tall) -->
+        <article class="bento-card card-app" role="listitem" aria-labelledby="service-app-heading">
+          <div class="card-shell gradient-border card-hover-glow">
+            <div class="card-core">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                  <path d="M2 17l10 5 10-5"/>
+                  <path d="M2 12l10 5 10-5"/>
+                </svg>
+              </div>
+              <h3 class="service-title" id="service-app-heading">Business Applications</h3>
+              <p class="service-desc">
+                Booking systems, customer portals, internal dashboards — whatever your business needs to run better. We build tools your team will actually want to use.
+              </p>
+              <ul class="service-tags" aria-label="What's included">
+                <li>Custom tools</li>
+                <li>User accounts</li>
+                <li>Integrations</li>
+                <li>Ongoing support</li>
+              </ul>
+              <div class="card-glow card-glow-indigo" aria-hidden="true"></div>
+            </div>
+          </div>
+          <div class="service-visual app-visual" aria-hidden="true">
+            <div class="db-diagram">
+              <div class="db-table">
+                <div class="db-header">users</div>
+                <div class="db-row"><span class="key"></span>id</div>
+                <div class="db-row">email</div>
+                <div class="db-row">role</div>
+              </div>
+              <div class="db-line"></div>
+              <div class="db-table">
+                <div class="db-header">projects</div>
+                <div class="db-row"><span class="key"></span>id</div>
+                <div class="db-row">user_id</div>
+                <div class="db-row">status</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Service 3: Performance (Small) -->
+        <article class="bento-card card-perf" role="listitem" aria-labelledby="service-perf-heading">
+          <div class="card-shell gradient-border card-hover-glow">
+            <div class="card-core">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+              <h3 class="service-title perf-title" id="service-perf-heading">Speed That Converts</h3>
+              <div class="perf-score" aria-label="Performance score 98">
+                <div class="score-ring" aria-hidden="true">
+                  <svg viewBox="0 0 36 36">
+                    <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#1e293b" stroke-width="2"/>
+                    <path class="score-arc" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="98, 100"/>
+                  </svg>
+                  <span class="score-num">98</span>
+                </div>
+                <span class="score-label">Google Speed Score</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Service 4: DevOps (Small) -->
+        <article class="bento-card card-devops" role="listitem" aria-labelledby="service-devops-heading">
+          <div class="card-shell gradient-border card-hover-glow">
+            <div class="card-core">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+                  <path d="M3 3v5h5"/>
+                  <path d="M12 7v5l4 2"/>
+                </svg>
+              </div>
+              <h3 class="service-title perf-title" id="service-devops-heading">Hosting & Maintenance</h3>
+              <div class="pipeline" aria-label="Deployment pipeline stages">
+                <div class="pipe-step done" aria-label="Design complete">
+                  <span class="pipe-dot" aria-hidden="true"></span>
+                  <span>Design</span>
+                </div>
+                <div class="pipe-line" aria-hidden="true"></div>
+                <div class="pipe-step done" aria-label="Build complete">
+                  <span class="pipe-dot" aria-hidden="true"></span>
+                  <span>Build</span>
+                </div>
+                <div class="pipe-line" aria-hidden="true"></div>
+                <div class="pipe-step active" aria-label="Live and maintained">
+                  <span class="pipe-dot" aria-hidden="true"></span>
+                  <span>Live</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== IMPACT / ROI CALCULATOR ===== -->
+  <section class="section roi-calculator" id="roi" aria-labelledby="roi-heading">
+    <div class="container">
+      <div class="roi-shell gradient-border card-hover-glow reveal-item">
+        <div class="roi-core">
+          <div class="roi-header">
+            <div class="eyebrow">Measurable Impact</div>
+            <h2 class="roi-heading" id="roi-heading">The value of speed.</h2>
+            <p class="roi-desc">We guarantee sub-second load times. See how a 1-second improvement affects your bottom line based on industry conversion standards.</p>
+          </div>
+          <div class="roi-interactive">
+            <div class="roi-controls">
+              <label for="traffic-slider" class="slider-label">
+                Monthly Visitors: <span id="traffic-display">10,000</span>
+              </label>
+              <input type="range" id="traffic-slider" class="custom-slider" min="1000" max="100000" step="1000" value="10000" aria-label="Monthly Visitors">
+              <div class="slider-markers" aria-hidden="true">
+                <span>1k</span>
+                <span>50k</span>
+                <span>100k</span>
+              </div>
+            </div>
+            <div class="roi-results" aria-live="polite">
+              <div class="result-card">
+                <span class="result-label">Extra Leads / Month</span>
+                <span class="result-value" id="leads-display">+84</span>
+              </div>
+              <div class="result-card result-primary">
+                <span class="result-label">Est. Added Revenue / Yr</span>
+                <span class="result-value" id="revenue-display">€24,500</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORK / PROJECTS ===== -->
+  <section class="section work" id="work" aria-labelledby="work-heading">
+    <div class="container">
+      <div class="section-header split-header">
+        <div class="split-left">
+          <div class="eyebrow reveal-item">Selected work</div>
+          <h2 class="section-heading reveal-item" id="work-heading">
+            Results we're<br/>proud of.
+          </h2>
+        </div>
+        <div class="split-right reveal-item">
+          <p class="section-sub">
+            Every project starts with your goals and ends with measurable results. Here's a selection from the past two years.
+          </p>
+        </div>
+      </div>
+
+      <div class="projects-list" role="list" aria-label="Portfolio projects">
+
+        <article class="project-item reveal-item" role="listitem" id="project-arkiv">
+          <div class="project-number" aria-hidden="true">01</div>
+          <div class="project-info">
+            <div class="project-tags" aria-label="Project type">
+              <span>Platform</span>
+              <span>Web App</span>
+            </div>
+            <h3 class="project-name">Arkiv</h3>
+            <p class="project-desc">A document management platform for a legal firm. Reduced their document processing time by 60% and gave every team member a single, secure place to collaborate.</p>
+          </div>
+          <div class="project-meta">
+            <div class="project-tech" aria-label="Technologies">Next.js · PostgreSQL · AWS</div>
+            <div class="project-year">2025</div>
+          </div>
+          <div class="project-image" aria-hidden="true">
+            <picture>
+              <source srcset="/home/fredrik/.gemini/antigravity/brain/d7b501eb-ba32-4624-ad30-e6e016fbad8f/arkiv_project_preview_1774904547518.png" type="image/webp">
+              <img src="/home/fredrik/.gemini/antigravity/brain/d7b501eb-ba32-4624-ad30-e6e016fbad8f/arkiv_project_preview_1774904547518.png" alt="Arkiv" class="project-img-content" loading="lazy">
+            </picture>
+          </div>
+          <button class="project-link trigger-drawer" data-case="arkiv" aria-label="View Arkiv case study" aria-haspopup="dialog">
+            <span>View case</span>
+            <span class="link-arrow" aria-hidden="true">→</span>
+          </button>
+        </article>
+
+        <article class="project-item reveal-item" role="listitem" id="project-meridian">
+          <div class="project-number" aria-hidden="true">02</div>
+          <div class="project-info">
+            <div class="project-tags" aria-label="Project type">
+              <span>Website</span>
+              <span>Design</span>
+            </div>
+            <h3 class="project-name">Meridian Labs</h3>
+            <p class="project-desc">Corporate website for a biotech startup. The new site increased qualified lead enquiries by 31% in the first month through better storytelling and a faster user experience.</p>
+          </div>
+          <div class="project-meta">
+            <div class="project-tech" aria-label="Technologies">Next.js · Three.js · Framer</div>
+            <div class="project-year">2025</div>
+          </div>
+          <div class="project-image" aria-hidden="true">
+            <picture>
+              <source srcset="/home/fredrik/.gemini/antigravity/brain/d7b501eb-ba32-4624-ad30-e6e016fbad8f/meridian_project_preview_1774904607460.png" type="image/webp">
+              <img src="/home/fredrik/.gemini/antigravity/brain/d7b501eb-ba32-4624-ad30-e6e016fbad8f/meridian_project_preview_1774904607460.png" alt="Meridian Labs" class="project-img-content" loading="lazy">
+            </picture>
+          </div>
+          <button class="project-link trigger-drawer" data-case="meridian" aria-label="View Meridian Labs case study" aria-haspopup="dialog">
+            <span>View case</span>
+            <span class="link-arrow" aria-hidden="true">→</span>
+          </button>
+        </article>
+
+        <article class="project-item reveal-item" role="listitem" id="project-skift">
+          <div class="project-number" aria-hidden="true">03</div>
+          <div class="project-info">
+            <div class="project-tags" aria-label="Project type">
+              <span>Platform</span>
+              <span>Mobile</span>
+            </div>
+            <h3 class="project-name">Skift</h3>
+            <p class="project-desc">A shift-scheduling tool for hospitality groups. Replaced spreadsheets and WhatsApp groups for 800+ daily users across 14 venues — now expanding to 30 more.</p>
+          </div>
+          <div class="project-meta">
+            <div class="project-tech" aria-label="Technologies">React · Node.js · Redis</div>
+            <div class="project-year">2024</div>
+          </div>
+          <div class="project-image" aria-hidden="true">
+            <picture>
+              <source srcset="/home/fredrik/.gemini/antigravity/brain/d7b501eb-ba32-4624-ad30-e6e016fbad8f/skift_project_preview_1774904677444.png" type="image/webp">
+              <img src="/home/fredrik/.gemini/antigravity/brain/d7b501eb-ba32-4624-ad30-e6e016fbad8f/skift_project_preview_1774904677444.png" alt="Skift" class="project-img-content" loading="lazy">
+            </picture>
+          </div>
+          <button class="project-link trigger-drawer" data-case="skift" aria-label="View Skift case study" aria-haspopup="dialog">
+            <span>View case</span>
+            <span class="link-arrow" aria-hidden="true">→</span>
+          </button>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESS ===== -->
+  <section class="section process" id="process" aria-labelledby="process-heading">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow reveal-item">How we work</div>
+        <h2 class="section-heading reveal-item" id="process-heading">
+          A process built<br/>for clarity.
+        </h2>
+      </div>
+
+      <div class="process-grid" role="list" aria-label="Our process steps">
+
+        <div class="process-step reveal-item" role="listitem">
+          <div class="step-shell gradient-border card-hover-glow">
+            <div class="step-core">
+              <div class="step-num" aria-label="Step 1">01</div>
+              <h3 class="step-title">Understand your needs</h3>
+              <p class="step-desc">We start by listening. What does your business do? Who are your customers? What's working and what isn't? No jargon, just honest questions.</p>
+              <div class="step-duration">Week 1</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="process-step reveal-item" role="listitem">
+          <div class="step-shell gradient-border card-hover-glow">
+            <div class="step-core">
+              <div class="step-num" aria-label="Step 2">02</div>
+              <h3 class="step-title">Plan & design</h3>
+              <p class="step-desc">We create a visual blueprint of your project that you can see and click through before we start building. No surprises down the road.</p>
+              <div class="step-duration">Week 2–3</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="process-step reveal-item" role="listitem">
+          <div class="step-shell gradient-border card-hover-glow">
+            <div class="step-core">
+              <div class="step-num" aria-label="Step 3">03</div>
+              <h3 class="step-title">Build & refine</h3>
+              <p class="step-desc">You see progress every two weeks with a live preview you can share with your team. Give feedback, and we adjust — until it's exactly right.</p>
+              <div class="step-duration">Weeks 4–10</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="process-step reveal-item" role="listitem">
+          <div class="step-shell gradient-border card-hover-glow">
+            <div class="step-core">
+              <div class="step-num" aria-label="Step 4">04</div>
+              <h3 class="step-title">Launch & support</h3>
+              <p class="step-desc">We handle the go-live, make sure everything runs smoothly, and stay on call for two weeks after launch — included in the price.</p>
+              <div class="step-duration">Week 11–12</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TECH STACK MATRIX ===== -->
+  <section class="section tech-matrix" id="expertise" aria-labelledby="tech-heading">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow reveal-item">Our Expertise</div>
+        <h2 class="section-heading reveal-item" id="tech-heading">
+          The right tools<br/>for the job.
+        </h2>
+      </div>
+
+      <div class="tech-grid reveal-item" role="list" aria-label="Technology Stack">
+        <div class="tech-card bento-trigger" data-tech="react" role="button" tabindex="0">
+          <div class="tech-icon">⚛</div>
+          <div class="tech-name">React & Next.js</div>
+        </div>
+        <div class="tech-card bento-trigger" data-tech="ts" role="button" tabindex="0">
+          <div class="tech-icon" style="color:#3178c6;">TS</div>
+          <div class="tech-name">TypeScript</div>
+        </div>
+        <div class="tech-card bento-trigger" data-tech="db" role="button" tabindex="0">
+          <div class="tech-icon">🐘</div>
+          <div class="tech-name">PostgreSQL</div>
+        </div>
+        <div class="tech-card bento-trigger" data-tech="cloud" role="button" tabindex="0">
+          <div class="tech-icon">☁️</div>
+          <div class="tech-name">AWS & Vercel</div>
+        </div>
+        <div class="tech-card bento-trigger" data-tech="anim" role="button" tabindex="0">
+          <div class="tech-icon">✨</div>
+          <div class="tech-name">WebGL & Motion</div>
+        </div>
+        
+        <div class="tech-showcase-panel">
+          <h3 class="ts-title">Hover a technology to see its application.</h3>
+          <p class="ts-desc" id="tech-desc">We use modern, scalable architectures that ensure your platform remains fast, secure, and easy to maintain over years, not months.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3D ARCHITECTURE LAYER ===== -->
+  <section class="section arch-matrix" id="architecture" aria-labelledby="arch-heading">
+    <div class="container arch-container">
+      <div class="arch-info reveal-item">
+        <div class="eyebrow">Scalable Architecture</div>
+        <h2 class="section-heading" id="arch-heading">Built to sustain infinite scale.</h2>
+        <p class="section-sub">We decouple the frontend from the database. This means when your product goes viral, your site doesn't crash—it merely serves cached edge variants while scaling identical microservices on-demand.</p>
+      </div>
+      <div class="arch-visual reveal-item">
+        <div class="arch-scene">
+          <div class="arch-cube layer-frontend" data-level="3">
+            <span>Frontend / CDN Edge</span>
+          </div>
+          <div class="arch-cube layer-api" data-level="2">
+            <span>API Serverless Layer</span>
+          </div>
+          <div class="arch-cube layer-db" data-level="1">
+            <span>Distributed Database Cluster</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about" id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content">
+          <div class="eyebrow reveal-item">About the studio</div>
+          <h2 class="section-heading about-heading reveal-item" id="about-heading">
+            Small team.<br/>
+            Serious output.
+          </h2>
+          <p class="about-body reveal-item">
+            We're a small, dedicated team of five. No middlemen, no outsourcing — the people you talk to are the people building your project. From the first sketch to the final launch.
+          </p>
+          <p class="about-body reveal-item">
+            We take on a limited number of clients each quarter so we can give every project the care it deserves. If there's a wait, it's because we're finishing something important.
+          </p>
+
+          <div class="about-values reveal-item" role="list" aria-label="Studio values">
+            <div class="value-item" role="listitem">
+              <div class="value-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </div>
+              <span>Reliable products that just work</span>
+            </div>
+            <div class="value-item" role="listitem">
+              <div class="value-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </div>
+              <span>Talk directly with your project lead</span>
+            </div>
+            <div class="value-item" role="listitem">
+              <div class="value-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </div>
+              <span>Clear, fixed pricing — no hidden fees</span>
+            </div>
+            <div class="value-item" role="listitem">
+              <div class="value-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </div>
+              <span>You own everything we create, from day one</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual reveal-item" aria-hidden="true">
+          <div class="team-card-shell">
+            <picture>
+              <source srcset="/home/fredrik/.gemini/antigravity/brain/d7b501eb-ba32-4624-ad30-e6e016fbad8f/team_studio_preview_1774904844001.png" type="image/webp">
+              <img src="/home/fredrik/.gemini/antigravity/brain/d7b501eb-ba32-4624-ad30-e6e016fbad8f/team_studio_preview_1774904844001.png" alt="Team" class="about-team-img" loading="lazy">
+            </picture>
+            <div class="team-card-core">
+              <div class="team-avatars">
+                <div class="avatar av-1" role="img" aria-label="Team member"></div>
+                <div class="avatar av-2" role="img" aria-label="Team member"></div>
+                <div class="avatar av-3" role="img" aria-label="Team member"></div>
+                <div class="avatar-more" aria-label="2 more team members">+2</div>
+              </div>
+              <div class="team-label">The Havn team</div>
+              <div class="team-status">
+                <span class="status-dot green" aria-hidden="true"></span>
+                Taking new clients — Q3 2026
+              </div>
+
+              <div class="about-metrics" role="list" aria-label="Studio metrics">
+                <div class="am-item" role="listitem">
+                  <span class="am-num" aria-label="47 projects">47 projects</span>
+                  <span class="am-label">delivered since 2017</span>
+                </div>
+                <div class="am-item" role="listitem">
+                  <span class="am-num" aria-label="Zero downtime">0 incidents</span>
+                  <span class="am-label">unplanned outages</span>
+                </div>
+                <div class="am-item" role="listitem">
+                  <span class="am-num" aria-label="4.2 weeks">~4 weeks</span>
+                  <span class="am-label">average delivery time</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <div class="eyebrow reveal-item" style="text-align:center;">What clients say</div>
+      <h2 class="section-heading reveal-item" id="testimonials-heading" style="text-align:center;">
+        Words we keep coming back to.
+      </h2>
+
+      <div class="testimonials-grid reveal-item" role="list" aria-label="Client testimonials">
+
+        <blockquote class="testimonial-card t-wide" role="listitem">
+          <div class="t-shell gradient-border card-hover-glow">
+            <div class="t-core">
+              <div class="t-stars" aria-label="5 stars">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#10b981" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#10b981" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#10b981" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#10b981" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#10b981" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <p class="t-quote">"Havn delivered our new platform in just 11 weeks. Our previous agency promised it in six months and never even started. The result has been transformative for our daily operations."</p>
+              <footer class="t-author">
+                <div class="t-avatar ta-1" role="img" aria-label="Emil Sandström"></div>
+                <div>
+                  <div class="t-name">Emil Sandström</div>
+                  <div class="t-role">CTO, Arkiv Legal</div>
+                </div>
+              </footer>
+            </div>
+          </div>
+        </blockquote>
+
+        <blockquote class="testimonial-card" role="listitem">
+          <div class="t-shell gradient-border card-hover-glow">
+            <div class="t-core">
+              <div class="t-stars" aria-label="5 stars">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#10b981" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#10b981" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#10b981" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#10b981" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#10b981" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <p class="t-quote">"Our new website loads in under a second. The difference in leads was immediate — enquiries went up 31% in the first month. It pays for itself every single week."</p>
+              <footer class="t-author">
+                <div class="t-avatar ta-2" role="img" aria-label="Nina Bergström"></div>
+                <div>
+                  <div class="t-name">Nina Bergström</div>
+                  <div class="t-role">Founder, Meridian Labs</div>
+                </div>
+              </footer>
+            </div>
+          </div>
+        </blockquote>
+
+        <blockquote class="testimonial-card" role="listitem">
+          <div class="t-shell gradient-border card-hover-glow">
+            <div class="t-core">
+              <div class="t-stars" aria-label="5 stars">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#10b981" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#10b981" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#10b981" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#10b981" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#10b981" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <p class="t-quote">"Skift replaced our broken spreadsheet system for managing shifts across 14 venues. It works perfectly, our managers love it, and we're now rolling it out to 30 more locations."</p>
+              <footer class="t-author">
+                <div class="t-avatar ta-3" role="img" aria-label="Oskar Lindvall"></div>
+                <div>
+                  <div class="t-name">Oskar Lindvall</div>
+                  <div class="t-role">Operations Director, Skift</div>
+                </div>
+              </footer>
+            </div>
+          </div>
+        </blockquote>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ESTIMATOR ===== -->
+  <section class="section pricing-estimator" id="estimator" aria-labelledby="estimator-heading">
+    <div class="container">
+      <div class="pe-shell gradient-border card-hover-glow reveal-item">
+        <div class="pe-core">
+          <div class="section-header">
+            <div class="eyebrow">Cost Estimator</div>
+            <h2 class="section-heading" id="estimator-heading">Get an instant estimate.</h2>
+          </div>
+          <div class="pe-wizard" id="pe-wizard">
+            
+            <div class="pe-step active" data-step="1">
+              <h3>What are you looking to build?</h3>
+              <div class="pe-options">
+                <button class="pe-option" data-val="15000">
+                  <strong>Marketing Website</strong>
+                  <span>High-end corporate site or portfolio.</span>
+                </button>
+                <button class="pe-option" data-val="30000">
+                  <strong>Web Application</strong>
+                  <span>Complex SaaS, dashboard, or internal tool.</span>
+                </button>
+                <button class="pe-option" data-val="40000">
+                  <strong>Both (Platform suite)</strong>
+                  <span>Marketing site + core web app.</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="pe-step" data-step="2">
+              <h3>Do you have branding ready?</h3>
+              <div class="pe-options">
+                <button class="pe-option" data-val="0">
+                  <strong>Yes, fully mapped</strong>
+                  <span>We just need to apply it nicely.</span>
+                </button>
+                <button class="pe-option" data-val="4000">
+                  <strong>Somewhat</strong>
+                  <span>We need it expanded for digital use cases.</span>
+                </button>
+                <button class="pe-option" data-val="8500">
+                  <strong>No, start from scratch</strong>
+                  <span>Full brand identity design.</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="pe-step" data-step="3">
+              <h3>What is your timeline?</h3>
+              <div class="pe-options">
+                <button class="pe-option" data-val="1">
+                  <strong>Standard (8-12 Weeks)</strong>
+                  <span>Regular sprint cycle.</span>
+                </button>
+                <button class="pe-option" data-val="1.5">
+                  <strong>Fast-tracked (3-5 Weeks)</strong>
+                  <span>Priority queue, accelerated output.</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="pe-result hidden" id="pe-result">
+              <h3>Estimated Budget</h3>
+              <div class="pe-total" id="pe-total-val">€15,000 - €20,000</div>
+              <p>This is a rough estimate based on your inputs. Let's talk to get a concrete quote.</p>
+              <button class="btn-primary" aria-haspopup="dialog" aria-expanded="false">
+                <span>Book a free consultation</span>
+                <span class="btn-icon" aria-hidden="true">↗</span>
+              </button>
+              <button class="btn-ghost" id="pe-reset">Recalculate</button>
+            </div>
+
+            <div class="pe-progress">
+              <div class="pe-progress-bar" id="pe-bar"></div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-content">
+          <div class="eyebrow reveal-item">Get in touch</div>
+          <h2 class="section-heading contact-heading reveal-item" id="contact-heading">
+            Let's build<br/>
+            something real.
+          </h2>
+          <p class="contact-sub reveal-item">
+            Tell us about your business and what you need. We'll reply within one business day with ideas and honest pricing.
+          </p>
+
+          <div class="contact-links reveal-item">
+            <a href="mailto:hello@havnstudio.com" class="contact-link" aria-label="Email us at hello@havnstudio.com">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              hello@havnstudio.com
+            </a>
+            <a href="tel:+46312847192" class="contact-link" aria-label="Call us at +46 31 284 71 92">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44A2 2 0 0 1 3.58 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              +46 31 284 71 92
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal-item">
+          <div class="form-shell">
+            <div class="form-core">
+              <form class="contact-form" id="contact-form" novalidate aria-label="Contact form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="contact-name">Name</label>
+                    <input type="text" id="contact-name" name="name" placeholder="Your name" autocomplete="name" required aria-required="true" />
+                    <span class="form-error" id="name-error" role="alert" aria-live="polite"></span>
+                  </div>
+                  <div class="form-group">
+                    <label for="contact-email">Email</label>
+                    <input type="email" id="contact-email" name="email" placeholder="you@company.com" autocomplete="email" required aria-required="true" />
+                    <span class="form-error" id="email-error" role="alert" aria-live="polite"></span>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="contact-project">Project type</label>
+                  <select id="contact-project" name="project" required aria-required="true">
+                    <option value="" disabled selected>Select a service</option>
+                    <option value="website">New website</option>
+                    <option value="fullstack">Business application</option>
+                    <option value="both">Website + application</option>
+                    <option value="other">Other / Not sure yet</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="contact-message">Tell us about your project</label>
+                  <textarea id="contact-message" name="message" rows="5" placeholder="What does your business do? What do you need a website or application for? Any timeline in mind?" required aria-required="true"></textarea>
+                  <span class="form-error" id="message-error" role="alert" aria-live="polite"></span>
+                </div>
+                <button type="submit" class="btn-primary form-submit" id="form-submit-btn" aria-label="Send your message">
+                  <span class="btn-text">Send message</span>
+                  <span class="btn-icon" aria-hidden="true">↗</span>
+                </button>
+                <div class="form-success" id="form-success" role="alert" aria-live="polite" aria-atomic="true" hidden>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Message sent. We'll reply within one business day.
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo footer-logo" aria-label="Havn Studio home">
+            <div class="logo-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M2 10 L10 2 L18 10 L10 18 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M6 10 L10 6 L14 10 L10 14 Z" fill="currentColor" opacity="0.6"/>
+              </svg>
+            </div>
+            <span>Havn Studio</span>
+          </a>
+          <p class="footer-tagline">Design-led digital studio.<br/>Based in Göteborg, Sweden.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <div class="footer-nav-col">
+            <div class="footer-nav-heading">Studio</div>
+            <a href="#services">Services</a>
+            <a href="#work">Work</a>
+            <a href="#process">Process</a>
+            <a href="#about">About</a>
+          </div>
+          <div class="footer-nav-col">
+            <div class="footer-nav-heading">Legal</div>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Policy</a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Havn Studio AB. All rights reserved.</p>
+        <div class="footer-socials" aria-label="Social media links">
+          <a href="#" aria-label="GitHub" class="social-link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="LinkedIn" class="social-link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+              <rect x="2" y="9" width="4" height="12"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Twitter / X" class="social-link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M4 4l16 16M4 20L20 4"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== MODALS & OVERLAYS ===== -->
+
+  <!-- Booking Modal -->
+  <div class="booking-modal-overlay" id="booking-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+    <div class="bm-backdrop"></div>
+    <div class="booking-modal-content">
+      <button class="bm-close" aria-label="Close booking modal">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+      <div class="bm-body">
+        <div class="bm-header">
+          <h2 id="booking-title">Schedule a Consultation</h2>
+          <p>Pick a time that works for you. We'll connect on a quick 30-minute discovery call.</p>
+        </div>
+        <div class="bm-mock-calendar">
+          <!-- Stylized Mock Booking UI to preserve aesthetic -->
+          <div class="mc-sidebar">
+            <div class="mc-avatar"></div>
+            <h3>Havn Studio</h3>
+            <p>30 Min Meeting</p>
+            <div class="mc-meta"><span class="mc-icon">🎥</span> Google Meet</div>
+          </div>
+          <div class="mc-main">
+            <h4>Select a Date & Time</h4>
+            <div class="mc-dates">
+              <div class="mc-date">Mon<br><strong>12</strong></div>
+              <div class="mc-date active">Tue<br><strong>13</strong></div>
+              <div class="mc-date">Wed<br><strong>14</strong></div>
+              <div class="mc-date">Thu<br><strong>15</strong></div>
+            </div>
+            <div class="mc-times">
+              <button class="mc-time">10:00</button>
+              <button class="mc-time">11:30</button>
+              <button class="mc-time">14:00</button>
+              <button class="mc-time">15:30</button>
+            </div>
+            <button class="btn-primary mc-confirm">Confirm Time</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Case Study Drawer -->
+  <div class="drawer-overlay" id="case-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <div class="drawer-backdrop"></div>
+    <div class="drawer-container">
+      <div class="drawer-header">
+        <h2 id="drawer-title" class="drawer-client-name">Project Name</h2>
+        <button class="drawer-close" aria-label="Close case study">Close ✕</button>
+      </div>
+      <div class="drawer-body">
+        <div class="drawer-hero-image" id="drawer-image"></div>
+        <div class="drawer-meta">
+          <div class="dm-item"><strong>Client:</strong> <span id="drawer-client">...</span></div>
+          <div class="dm-item"><strong>Timeline:</strong> <span id="drawer-timeline">...</span></div>
+          <div class="dm-item"><strong>Services:</strong> <span id="drawer-services">...</span></div>
+        </div>
+        <div class="drawer-content-box">
+          <h3>The Challenge</h3>
+          <p id="drawer-challenge">...</p>
+          
+          <h3>The Solution</h3>
+          <p id="drawer-solution">...</p>
+          
+          <div class="drawer-results">
+            <div class="dr-stat">
+              <strong id="drawer-r1-val">...</strong>
+              <span id="drawer-r1-label">...</span>
+            </div>
+            <div class="dr-stat">
+              <strong id="drawer-r2-val">...</strong>
+              <span id="drawer-r2-label">...</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CLIENT LOGIN OVERLAY ===== -->
+  <div class="auth-overlay" id="auth-modal" aria-hidden="true">
+    <div class="auth-backdrop"></div>
+    <div class="auth-panel" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+      <button class="auth-close" aria-label="Close login">✕</button>
+      <div class="auth-box">
+        <h2 id="auth-title">Client Workspace</h2>
+        <p>Access your staging builds, project roadmaps, and latest invoices securely.</p>
+        <form class="auth-form" onsubmit="event.preventDefault();">
+          <input type="email" placeholder="client@company.com" required />
+          <input type="password" placeholder="••••••••" required />
+          <button type="submit" class="btn-primary auth-submit">Authenticate</button>
+        </form>
+        <div class="auth-foot">Having trouble logging in? <a href="#">Contact lead developer</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== BENTO EXPANSION OVERLAY ===== -->
+  <div class="bento-overlay" id="bento-overlay" aria-hidden="true">
+    <div class="bento-content" id="bento-content">
+      <button class="bento-close" aria-label="Close detail view">✕</button>
+      <div class="bento-icon" id="bento-large-icon"></div>
+      <h2 id="bento-large-title">Title</h2>
+      <p id="bento-large-desc">Description</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

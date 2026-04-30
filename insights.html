@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Insights - Havn Studio</title>
+  <meta property="og:title" content="Insights - Havn Studio" />
+  <meta property="og:description" content="Technical deep dives and design philosophy from the Havn Studio engineering team." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body class="insights-page">
+
+  <div id="read-progress" class="read-progress"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav-island" id="main-nav" role="navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-mark"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M2 10 L10 2 L18 10 L10 18 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 10 L10 6 L14 10 L10 14 Z" fill="currentColor" opacity="0.6"/></svg></div>
+        <span>Havn Studio</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html#services" class="nav-link">Services</a>
+        <a href="index.html#work" class="nav-link">Work</a>
+        <a href="index.html#process" class="nav-link">Process</a>
+        <a href="index.html#about" class="nav-link">About</a>
+        <a href="insights.html" class="nav-link active">Insights</a>
+      </div>
+      <div class="nav-actions" style="display: flex; gap: 0.5rem; align-items:center;">
+        <button class="nav-cta" onclick="window.location.href='index.html#contact'">
+          <span>Start a project</span><span class="cta-icon">↗</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <article class="article-container reveal-item">
+    <div class="article-header">
+      <div class="eyebrow" style="color: var(--accent); margin-bottom: 1rem;">Engineering</div>
+      <h1 class="article-title">The Death of Monolithic Systems in Enterprise Scaling</h1>
+      <div class="article-meta">
+        <span>By Linus T. — Lead Architect</span>
+        <span class="meta-dot">•</span>
+        <span>5 min read</span>
+      </div>
+    </div>
+    
+    <div class="article-content">
+      <p class="lead">For the last decade, growing a business meant growing a massive codebase. But as modern traffic spikes become unpredictable, the single-server paradigm is collapsing. Welcome to the era of composed edge architecture.</p>
+      
+      <h2>Why WordPress fails at scale</h2>
+      <p>When you attach a heavy database querying cycle to every single page load, you are inherently placing a ceiling on your growth. Caching layers like Redis or Memcached can bandage the wound temporarily, but during high-concurrency events (like a major product launch or viral PR cycle), monolithic PHP instances inevitably crash or lock up the database connection pool.</p>
+
+      <h2>The Serverless Alternative</h2>
+      <p>By decoupling the frontend (React/Next.js) from the backend, and compiling the UI into heavily cached flat assets served via a Global CDN, the site can withstand virtually infinite traffic. The backend simply becomes an isolated REST or GraphQL API that only computes when explicit user data mutation is necessary.</p>
+
+      <div class="code-showcase" style="background:#111; padding:2rem; border-radius:12px; margin:2rem 0; border:1px solid #333; font-family: JetBrains Mono; font-size: 0.9rem; color:#aaa;">
+        <span style="color:#f29766">export default</span> <span style="color:#7abada">function</span> <span style="color:#dcdcaa">HighPerformancePage</span>() {<br/>
+        &nbsp;&nbsp;<span style="color:#f29766">return</span> (<br/>
+        &nbsp;&nbsp;&nbsp;&nbsp;&lt;<span style="color:#569cd6">EdgeLayout</span>&gt;<br/>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;<span style="color:#569cd6">InstantLoadModule</span> /&gt;<br/>
+        &nbsp;&nbsp;&nbsp;&nbsp;&lt;/<span style="color:#569cd6">EdgeLayout</span>&gt;<br/>
+        &nbsp;&nbsp;);<br/>
+        }
+      </div>
+
+      <h2>Conclusion</h2>
+      <p>Transitioning architecture isn't just about speed metrics. It’s fundamentally about securing the revenue stream and guaranteeing that when 100,000 users attempt to checkout simultaneously, the application scales transparently without a single dropping request.</p>
+
+      <p style="margin-top: 4rem; margin-bottom: 20rem; color: var(--text-dim); text-align: center;">End of article. Notice how the reading progress bar mapped directly to depth.</p>
+    </div>
+  </article>
+
+  <script src="script.js"></script>
+</body>
+</html>
